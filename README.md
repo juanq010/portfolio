@@ -20,8 +20,8 @@ Site pessoal onde apresento minhas habilidades, meus projetos e os serviços de 
 
 | Projeto | Descrição | Site |
 |---|---|---|
-| Fonseca Auto Center | Site demonstrativo de oficina mecânica, com formulário de orçamento integrado ao WhatsApp | [Ver site](https://fonseca-auto-center.netlify.app) |
-| Fonseca Motors | Site demonstrativo do ramo automotivo, com animações e apresentação de veículos | [Ver site](https://fonseca-motors.netlify.app/) |
+| Fonseca Auto Center | Site demonstrativo de oficina mecânica, com formulário de orçamento integrado ao WhatsApp | [Ver site](https://fancy-paleturquoise-hippopotamus-91.hostingersite.com/) |
+| Fonseca Motors | Site demonstrativo do ramo automotivo, com animações e apresentação de veículos | [Ver site](https://ingenious-lime-whale-35.hostingersite.com/) |
 
 ## Como rodar
 
